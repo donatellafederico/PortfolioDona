@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Zen+Dots&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    /* background: url(./assets/fondo1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; */
+    font-family: "Montserrat", sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+header{
+    margin-bottom: 30px;
+}
+
+header,
+footer {
+    padding: 30px;
+    text-align: center;
+    color: white;
+}
+
+main {
+    width: 800px;
+    max-width: 95%;
+    margin: 0 auto;
+}
+
+.navegacion ul {
+    justify-content: center;
+    list-style: none;
+}
+
+.navegacion li {
+    display: inline;
+    padding: 10px;
+}
+
+.navegacion a {
+    text-decoration: none;
+    color: rgb(185, 0, 0);
+    border-bottom: 1px rgb(185, 0, 0) solid;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.navegacion a:hover {
+    color: white;
+    border-bottom: 1px rgb(255, 255, 255) solid;
+}
+
+h1,
+h2,
+p {
+    color: white;
+    margin-bottom: 30px;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Zen Dots", sans-serif;
+    margin-bottom: 30px;
+}
+
+p{
+    text-align: justify;
+}
+
+
+.seccion1 {
+    background: url(./assets/estrella.png);
+    background-size: cover;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.seccion1 img {
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
+.seccion2{
+    background: #131313;
+    padding: 20px;
+}
+
+/* .seccion1 h2, .seccion2 h2, .seccion3 h2, .seccion4 h2{
+    border: 1px rgb(185, 0, 0) solid;
+    padding: 10px 0px
+} */
+
+.centrar {
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+}
+
+section article {
+    padding-bottom: 50px;
+}
+
+
+.contenedor-proyectos {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    width: 100%;
+    position: relative;
+    padding: 100px 0;
+}
+
+.proyecto-item {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 40px;
+    width: 100%;
+}
+
+.proyecto-item img {
+    width: 60%;
+    height: auto;
+    border: 2px solid #333;
+    transition: transform 0.3s ease;
+}
+
+.proyecto-item img:hover {
+    transform: scale(1.02);
+    border-color: #ff0000;
+}
+
+.proyecto-descripcion {
+    width: 40%;
+    text-align: left;
+}
+
+.proyecto-descripcion h3 {
+    font-size: 1.5rem;
+    color: #ff0000;
+    margin-top: 0;
+    letter-spacing: 1px;
+}
+
+.proyecto-descripcion p {
+    font-size: 1rem;
+    color: #cccccc;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.sticker {
+    position: absolute;
+    z-index: 10;
+    filter: drop-shadow(5px 5px 10px rgba(0, 0, 0, 0.5));
+    pointer-events: none;
+}
+
+.sticker-cinta {
+    width: 150px;
+    top: 50px;
+    right: 30%;
+}
+
+.sticker-camara {
+    width: 250px;
+    top: 40%;
+    left: -25%;
+    transform: rotate(-15deg);
+    opacity: 0.8;
+}
+/* .sticker-gancho{
+    width: 200px;
+    top: 400px;
+    right: 60%;
+} */
+.sticker-gancho1{
+    width: 250px;
+    top: 210px;
+    right: 57%;
+}
+
+.seccion3_a {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    grid-template-rows: repeat(6, auto);
+    gap: 10px;
+}
+.seccion3_a img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.seccion3_a h3{
+    grid-column: 1/3;
+    grid-row: 1/2;
+    text-align: start;
+    color: white;
+}
+.seccion3_a p{
+    grid-column: 1/3;
+    grid-row: 2/3;
+    text-align: justify;
+}
+.seccion3_a img:nth-child(3) {
+    grid-column: 1/3;
+    grid-row: 3/4;
+}
+.seccion3_a img:nth-child(8){
+    grid-column: 1/3;
+    grid-row: 7/8;
+}
+
+.seccion3_b{
+    display: block;
+}
+.seccion3_b img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.seccion3_b h3{
+    text-align: start;
+    color: white;
+}
+
+.seccion3_c{
+    display: block;
+}
+.seccion3_c img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.seccion3_c h3{
+    text-align: start;
+    color: white;
+}
+.seccion3_d{
+    display: block;
+}
+.seccion3_d img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.seccion3_d h3{
+    text-align: start;
+    color: white;
+}
+
+.seccion3_e{
+    display: block;
+}
+.seccion3_e img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.seccion3_e h3{
+    text-align: start;
+    color: white;
+}
+
+.seccion3_a, .seccion3_b, .seccion3_c, .seccion3_d, .seccion3_e{
+    margin-bottom: 30px;
+}
